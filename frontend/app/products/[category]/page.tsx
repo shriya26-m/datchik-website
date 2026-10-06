@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -91,10 +90,6 @@ const categories = {
       "Smart controller solutions developed for connected and automated applications.",
 
     products: [
-      /* -------------------------------------------------
-         01. TOWEL WARMER
-      -------------------------------------------------- */
-
       {
         name: "Towel Warmer Controller Kit",
         slug: "towel-warmer-controller",
@@ -103,10 +98,6 @@ const categories = {
         description:
           "Smart controller for towel warmer applications.",
       },
-
-      /* -------------------------------------------------
-         02. COFFEE DISPENSER
-      -------------------------------------------------- */
 
       {
         name: "Coffee Dispenser Controller Kit",
@@ -117,10 +108,6 @@ const categories = {
           "Smart controller solution for coffee dispensing applications.",
       },
 
-      /* -------------------------------------------------
-         03. AC SINGLE POWER LED
-      -------------------------------------------------- */
-
       {
         name: "AC Orthopaedic Controller Kit - Single Power LED",
         slug: "ac-orthopaedic-kit",
@@ -129,10 +116,6 @@ const categories = {
         description:
           "AC orthopaedic controller kit with single power LED indication.",
       },
-
-      /* -------------------------------------------------
-         04. AC 3 STATUS LEDS
-      -------------------------------------------------- */
 
       {
         name: "AC Orthopaedic Controller Kit - 3 Status LEDs",
@@ -143,10 +126,6 @@ const categories = {
           "AC orthopaedic controller kit with three status LED indicators.",
       },
 
-      /* -------------------------------------------------
-         05. AC 3 VOLTAGE LEDS
-      -------------------------------------------------- */
-
       {
         name: "AC Orthopaedic Controller Kit - 3 AC Voltage LEDs",
         slug: "ac-orthopaedic-kit-voltage",
@@ -155,10 +134,6 @@ const categories = {
         description:
           "AC orthopaedic controller kit with three AC voltage LED indicators.",
       },
-
-      /* -------------------------------------------------
-         06. DC ORTHOPAEDIC
-      -------------------------------------------------- */
 
       {
         name: "DC Orthopaedic Controller Kit - 3 DC Level Status LEDs",
@@ -169,10 +144,6 @@ const categories = {
           "DC orthopaedic controller kit with three DC level status LED indicators.",
       },
 
-      /* -------------------------------------------------
-         07. AC ORTHOPADIC PCB
-      -------------------------------------------------- */
-
       {
         name: "AC Orthopaedic Kit - Single LED PCB",
         slug: "orthopadic-kit",
@@ -181,10 +152,6 @@ const categories = {
         description:
           "AC orthopaedic controller kit with a single LED PCB indication.",
       },
-
-      /* -------------------------------------------------
-         08. BODY MASSAGER CONTROLLER
-      -------------------------------------------------- */
 
       {
         name: "Body Massager Controller Kit",
@@ -211,10 +178,11 @@ const categories = {
       {
         name: "Panel Light",
         slug: "panel-light",
-        image: "/images/products/lighting/panel-light.jpg",
+        image: "/images/products/lighting/panellight.png",
         description:
           "Modern indoor lighting solution.",
       },
+
       {
         name: "Floodlight",
         slug: "flood-light",
@@ -222,31 +190,35 @@ const categories = {
         description:
           "High-output outdoor lighting solution.",
       },
+
       {
         name: "Streetlight",
         slug: "street-light",
-        image: "/images/products/lighting/street-light.jpg",
+        image: "/images/products/lighting/streetlight.png",
         description:
           "Lighting solution for roads and outdoor infrastructure.",
       },
+
       {
         name: "LED Bulb",
         slug: "led-bulb",
-        image: "/images/products/lighting/led-bulb.jpg",
+        image: "/images/products/lighting/LEDBULB.png",
         description:
           "LED lighting available from 0W to 15W.",
       },
+
       {
         name: "AC/DC Inverter",
         slug: "ac-dc-inverter",
-        image: "/images/products/lighting/ac-dc-inverter.jpg",
+        image: "/images/products/lighting/ac-dc.png",
         description:
           "Power conversion solution for electronic applications.",
       },
+
       {
         name: "Concealed Light",
         slug: "concealed-light",
-        image: "/images/products/lighting/concealed-light.jpg",
+        image: "/images/products/lighting/concealedlight.png",
         description:
           "Minimal architectural lighting solution.",
       },
@@ -357,8 +329,6 @@ export default async function CategoryPage({
 
             {data.products.map((product, index) => (
 
-              
-
               <Link
                 key={`${category}-${product.slug}`}
                 href={`/products/${category}/${product.slug}`}
@@ -367,16 +337,13 @@ export default async function CategoryPage({
 
                 {/* IMAGE */}
 
-                <div className="relative h-[580px] overflow-hidden rounded-[28px] bg-slate-100 sm:h-[420px] lg:h-[450px]">
+                <div className="relative flex h-[580px] items-center justify-center overflow-hidden rounded-[28px] bg-slate-100 p-6 sm:h-[420px] lg:h-[450px]">
 
-                 <Image
-  src={product.image}
-  alt={product.name}
-  fill
-  unoptimized
-  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-  className="object-contain scale-110 transition duration-700 group-hover:scale-115"
-/>
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className="block h-full w-full object-contain transition duration-700 group-hover:scale-105"
+                  />
 
                   {/* NUMBER */}
 
@@ -423,7 +390,6 @@ export default async function CategoryPage({
           </div>
 
         </div>
-
       </section>
 
       {/* =================================================

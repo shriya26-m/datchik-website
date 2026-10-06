@@ -29,18 +29,9 @@ const categories = [
     label: "Smart Electronics",
     description:
       "Smart controller solutions for connected and automated electronic applications.",
-    image: "/images/products/smart-solutions/towel-warmer-controller.jpeg",
+    image:
+      "/images/products/smart-solutions/towel-warmer-controller.jpeg",
   },
-
-  // {
-  //   number: "04",
-  //   name: "Body Massage",
-  //   slug: "body-massage",
-  //   label: "Wellness Electronics",
-  //   description:
-  //     "Electronic wellness products designed for massage, comfort and personal applications.",
-  //   image: "/images/products/body-massage/body-massager.jpg",
-  // },
 
   {
     number: "04",
@@ -49,17 +40,19 @@ const categories = [
     label: "Lighting Electronics",
     description:
       "Modern lighting products including panel lights, floodlights, streetlights and decorative solutions.",
-    image: "/images/products/lighting/panellight.png",
+    image: "/images/products/lighting/panel-light.jpg",
   },
 ];
 
 export default function ProductsPage() {
   return (
     <main className="min-h-screen bg-white text-[#061426]">
+      {/* ================================================= */}
       {/* HERO */}
+      {/* ================================================= */}
 
       <section className="relative overflow-hidden bg-[#061426] px-6 pb-24 pt-36 text-white lg:px-12">
-        <div className="absolute -right-40 top-10 h-96 w-96 rounded-full bg-cyan-400/10 blur-[120px]" />
+        <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-cyan-400/10 blur-[120px]" />
 
         <div className="mx-auto max-w-7xl">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
@@ -76,17 +69,20 @@ export default function ProductsPage() {
 
             <p className="max-w-xl text-lg leading-8 text-slate-400 lg:pb-2">
               Explore Datchik Electronics products across biomedical
-              electronics, gas detection, smart solutions, wellness electronics
-              and lighting.
+              electronics, gas detection, smart solutions and lighting.
             </p>
           </div>
         </div>
       </section>
 
+      {/* ================================================= */}
       {/* PRODUCT CATEGORIES */}
+      {/* ================================================= */}
 
       <section className="px-6 py-24 lg:px-12">
         <div className="mx-auto max-w-7xl">
+          {/* HEADER */}
+
           <div className="mb-16">
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-blue-600">
               Product Portfolio
@@ -94,7 +90,9 @@ export default function ProductsPage() {
 
             <h2 className="mt-5 text-4xl font-semibold md:text-6xl">
               Electronics built around
-              <span className="block text-slate-400">everyday needs.</span>
+              <span className="block text-slate-400">
+                everyday needs.
+              </span>
             </h2>
           </div>
 
@@ -116,12 +114,14 @@ export default function ProductsPage() {
                 {/* IMAGE + TITLE */}
 
                 <div className="flex items-center gap-7">
-                  <div className="relative hidden h-28 w-36 overflow-hidden rounded-2xl bg-slate-100 sm:block">
+                  <div className="relative hidden h-28 w-36 shrink-0 overflow-hidden rounded-2xl bg-slate-100 sm:block">
                     <Image
                       src={category.image}
                       alt={category.name}
                       fill
-                      className="object-contain p-4 transition duration-500 group-hover:scale-110"
+                      unoptimized
+                      sizes="144px"
+                      className="object-contain p-4 transition duration-500 group-hover:scale-105"
                     />
                   </div>
 
@@ -153,12 +153,14 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* ================================================= */}
       {/* CTA */}
+      {/* ================================================= */}
 
       <section className="px-6 pb-24 lg:px-12">
         <div className="mx-auto max-w-7xl">
           <div className="relative overflow-hidden rounded-[32px] bg-[#061426] px-8 py-16 text-white md:px-16">
-            <div className="absolute -right-20 -top-20 h-80 w-80 rounded-full bg-cyan-400/20 blur-[100px]" />
+            <div className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-cyan-400/20 blur-[100px]" />
 
             <div className="relative max-w-3xl">
               <p className="text-xs uppercase tracking-[0.3em] text-cyan-400">
@@ -188,3 +190,4 @@ export default function ProductsPage() {
     </main>
   );
 }
+

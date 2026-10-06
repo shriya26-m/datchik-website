@@ -12,7 +12,6 @@ export default function CompanyStory() {
 
       <div className="relative mx-auto max-w-7xl px-6">
         {/* Section heading */}
-
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -29,15 +28,14 @@ export default function CompanyStory() {
           </div>
 
           <h2 className="mt-6 max-w-4xl text-4xl font-bold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
-            Technology with a<span className="text-blue-600"> purpose.</span>
+            Technology with a
+            <span className="text-blue-600"> purpose.</span>
           </h2>
         </motion.div>
 
         {/* Main content */}
-
-        <div className="grid items-center gap-16 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="grid items-center gap-16 lg:grid-cols-[1fr_1fr]">
           {/* IMAGE */}
-
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -45,19 +43,22 @@ export default function CompanyStory() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[36px]">
+            {/* Image container */}
+            <div className="relative w-full overflow-hidden rounded-[36px] bg-slate-50">
               <Image
-                src="/images/about/about-hero.png"
+                src="/images/about/ourstory.png"
                 alt="Datchik Electronics"
-                fill
-                className="object-cover transition duration-700 hover:scale-105"
+                width={1536}
+                height={1024}
+                priority
+                className="h-auto w-full object-contain transition duration-700 hover:scale-[1.02]"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+              {/* Bottom overlay */}
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent" />
             </div>
 
             {/* Large number */}
-
             <div className="absolute -bottom-10 -right-6 hidden lg:block">
               <span className="text-[180px] font-black leading-none text-slate-100">
                 01
@@ -66,7 +67,6 @@ export default function CompanyStory() {
           </motion.div>
 
           {/* CONTENT */}
-
           <motion.div
             initial={{ opacity: 0, x: 60 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -102,7 +102,6 @@ export default function CompanyStory() {
             </div>
 
             {/* Expertise line */}
-
             <div className="mt-12 border-t border-slate-200 pt-8">
               <p className="mb-6 text-sm font-semibold uppercase tracking-[3px] text-slate-400">
                 Our Expertise
@@ -131,7 +130,6 @@ export default function CompanyStory() {
             </div>
 
             {/* Link */}
-
             <motion.a
               href="/contact"
               whileHover={{ x: 5 }}
@@ -146,3 +144,4 @@ export default function CompanyStory() {
     </section>
   );
 }
+

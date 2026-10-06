@@ -71,25 +71,41 @@ const products = {
     ],
   },
 
+  "biomedical/body-massager": {
+    number: "05",
+    name: "Body Massager",
+    category: "Biomedical",
+    label: "Wellness Electronics",
+    image: "/images/products/biomedical/body-massager.jpeg",
+    description:
+      "An electronic wellness product designed for practical massage and comfort applications.",
+    applications: [
+      "Personal wellness",
+      "Massage applications",
+      "Home use",
+      "Comfort applications",
+    ],
+  },
+
   /* =====================================================
-     BODY MASSAGE
+     BODY MASSAGE — OLD ROUTE SUPPORT
   ====================================================== */
 
-  // "body-massage/body-massager": {
-  //   number: "01",
-  //   name: "Body Massager",
-  //   category: "Body Massage",
-  //   label: "Wellness Electronics",
-  //   image: "/images/products/biomedical/body-massager.jpeg",
-  //   description:
-  //     "An electronic wellness product designed for practical massage and comfort applications.",
-  //   applications: [
-  //     "Personal wellness",
-  //     "Massage applications",
-  //     "Home use",
-  //     "Comfort applications",
-  //   ],
-  // },
+  "body-massage/body-massager": {
+    number: "05",
+    name: "Body Massager",
+    category: "Biomedical",
+    label: "Wellness Electronics",
+    image: "/images/products/biomedical/body-massager.jpeg",
+    description:
+      "An electronic wellness product designed for practical massage and comfort applications.",
+    applications: [
+      "Personal wellness",
+      "Massage applications",
+      "Home use",
+      "Comfort applications",
+    ],
+  },
 
   /* =====================================================
      GAS DETECTION
@@ -153,8 +169,7 @@ const products = {
     name: "Coffee Dispenser Controller Kit",
     category: "Smart Solutions",
     label: "Smart Electronics",
-    image:
-      "/images/products/smart-solutions/coffeedisp.jpeg",
+    image: "/images/products/smart-solutions/coffeedisp.jpeg",
     description:
       "A controller kit designed for coffee dispensing applications, providing reliable electronic control for automated coffee dispensing systems.",
     applications: [
@@ -220,6 +235,22 @@ const products = {
     ],
   },
 
+  "smart-solutions/dc-orthopaedic-kit": {
+    number: "06",
+    name: "DC Orthopaedic Controller Kit - 3 DC Level Status LEDs",
+    category: "Smart Solutions",
+    label: "Controller Kits",
+    image:
+      "/images/products/smart-solutions/DC Orthopaedic controller kit ( 1 power led + 3 different dc level status led).png",
+    description:
+      "A DC orthopaedic controller kit featuring three DC level status LED indicators for electronic control applications.",
+    applications: [
+      "Orthopaedic equipment",
+      "DC-powered applications",
+      "Level status indication",
+      "Electronic control systems",
+    ],
+  },
 
   "smart-solutions/orthopadic-kit": {
     number: "07",
@@ -254,24 +285,7 @@ const products = {
       "Personal wellness applications",
     ],
   },
-  "smart-solutions/dc-orthopaedic-kit": {
-    number: "06",
-    name: "DC Orthopaedic Controller Kit - 3 DC Level Status LEDs",
-    category: "Smart Solutions",
-    label: "Controller Kits",
-    image:
-      "/images/products/smart-solutions/DC Orthopaedic controller kit ( 1 power led + 3 different dc level status led).png",
-    description:
-      "A DC orthopaedic controller kit featuring three DC level status LED indicators for electronic control applications.",
-    applications: [
-      "Orthopaedic equipment",
-      "DC-powered applications",
-      "Level status indication",
-      "Electronic control systems",
-    ],
-  },
 
- 
   /* =====================================================
      LIGHTING
   ====================================================== */
@@ -281,7 +295,10 @@ const products = {
     name: "Panel Light",
     category: "Lighting",
     label: "Indoor Lighting",
+
+    // FIXED
     image: "/images/products/lighting/panellight.png",
+
     description:
       "Modern lighting designed for clean, efficient and practical indoor illumination.",
     applications: [
@@ -297,7 +314,10 @@ const products = {
     name: "Floodlight",
     category: "Lighting",
     label: "Outdoor Lighting",
+
+    // CORRECT
     image: "/images/products/lighting/floodlight.png",
+
     description:
       "High-output lighting designed for outdoor and large-area illumination.",
     applications: [
@@ -313,7 +333,10 @@ const products = {
     name: "Streetlight",
     category: "Lighting",
     label: "Infrastructure Lighting",
+
+    // FIXED
     image: "/images/products/lighting/streetlight.png",
+
     description:
       "Reliable lighting designed for roads, pathways and outdoor infrastructure.",
     applications: [
@@ -329,7 +352,10 @@ const products = {
     name: "LED Bulb",
     category: "Lighting",
     label: "General Lighting",
+
+    // FIXED
     image: "/images/products/lighting/LEDBULB.png",
+
     description:
       "Energy-efficient LED lighting solutions available from 0W to 15W.",
     applications: [
@@ -345,7 +371,10 @@ const products = {
     name: "AC/DC Inverter",
     category: "Lighting",
     label: "Power Electronics",
+
+    // FIXED
     image: "/images/products/lighting/ac-dc.png",
+
     description:
       "A power conversion solution designed for lighting and electronic applications.",
     applications: [
@@ -361,8 +390,10 @@ const products = {
     name: "Concealed Light",
     category: "Lighting",
     label: "Architectural Lighting",
-    image:
-      "/images/products/lighting/concealedlight.png",
+
+    // FIXED
+    image: "/images/products/lighting/concealedlight.png",
+
     description:
       "Minimal architectural lighting designed for modern interior applications.",
     applications: [
@@ -390,6 +421,18 @@ export function generateStaticParams() {
 }
 
 /* =====================================================
+   CATEGORY URL HELPER
+====================================================== */
+
+function getCategoryUrl(category: string, productCategory: string) {
+  if (category === "body-massage") {
+    return "/products/biomedical";
+  }
+
+  return `/products/${category}`;
+}
+
+/* =====================================================
    PRODUCT DETAIL PAGE
 ====================================================== */
 
@@ -410,6 +453,8 @@ export default async function ProductDetailPage({
     notFound();
   }
 
+  const categoryUrl = getCategoryUrl(category, product.category);
+
   return (
     <main className="min-h-screen bg-white text-[#061426]">
 
@@ -418,9 +463,6 @@ export default async function ProductDetailPage({
       ================================================== */}
 
       <section className="relative overflow-hidden bg-[#061426] text-white">
-
-        {/* Background glow */}
-
         <div className="pointer-events-none absolute -right-40 top-20 h-[500px] w-[500px] rounded-full bg-cyan-400/10 blur-[130px]" />
 
         <div className="mx-auto max-w-7xl px-6 pb-20 pt-32 lg:px-12">
@@ -439,7 +481,7 @@ export default async function ProductDetailPage({
             <span>/</span>
 
             <Link
-              href={`/products/${category}`}
+              href={categoryUrl}
               className="transition hover:text-cyan-400"
             >
               {product.category}
@@ -453,13 +495,11 @@ export default async function ProductDetailPage({
 
           </div>
 
-          {/* Main hero */}
+          {/* Main Hero */}
 
           <div className="mt-14 grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
 
-            {/* =================================================
-                PRODUCT IMAGE
-            ================================================== */}
+            {/* PRODUCT IMAGE */}
 
             <div className="group relative">
 
@@ -467,20 +507,21 @@ export default async function ProductDetailPage({
 
               <div className="relative overflow-hidden rounded-[32px] border border-white/10 bg-[#0b1d32]">
 
-                <div className="relative aspect-[4/3]">
+                <div className="flex min-h-[420px] items-center justify-center p-8 md:min-h-[520px] md:p-12">
 
                   <Image
                     src={product.image}
                     alt={product.name}
-                    fill
+                    width={1000}
+                    height={800}
                     priority
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-contain p-10 transition duration-700 ease-out group-hover:scale-105 md:p-16"
+                    unoptimized
+                    className="h-auto max-h-[460px] w-full object-contain transition duration-700 ease-out group-hover:scale-105"
                   />
 
                 </div>
 
-                {/* Product number */}
+                {/* Product Number */}
 
                 <div className="absolute left-6 top-6 flex items-center gap-3">
 
@@ -498,9 +539,7 @@ export default async function ProductDetailPage({
 
             </div>
 
-            {/* =================================================
-                PRODUCT CONTENT
-            ================================================== */}
+            {/* PRODUCT CONTENT */}
 
             <div>
 
@@ -540,7 +579,7 @@ export default async function ProductDetailPage({
                 </Link>
 
                 <Link
-                  href={`/products/${category}`}
+                  href={categoryUrl}
                   className="inline-flex items-center rounded-full border border-white/15 px-7 py-4 text-sm text-white transition hover:border-cyan-400 hover:text-cyan-400"
                 >
                   Back to Collection
@@ -551,9 +590,7 @@ export default async function ProductDetailPage({
             </div>
 
           </div>
-
         </div>
-
       </section>
 
       {/* =================================================
@@ -574,7 +611,6 @@ export default async function ProductDetailPage({
 
               <h2 className="mt-5 text-4xl font-semibold leading-tight md:text-5xl">
                 Built for
-
                 <span className="block text-slate-400">
                   practical applications.
                 </span>
@@ -644,7 +680,6 @@ export default async function ProductDetailPage({
 
               <h2 className="mt-5 text-4xl font-semibold md:text-5xl">
                 Where it
-
                 <span className="block text-slate-400">
                   fits.
                 </span>
@@ -654,37 +689,32 @@ export default async function ProductDetailPage({
 
             <div className="border-t border-slate-300">
 
-              {product.applications.map(
-                (application, index) => (
+              {product.applications.map((application, index) => (
 
-                  <div
-                    key={`${product.number}-${index}-${application}`}
-                    className="group flex items-center justify-between border-b border-slate-300 py-7 transition hover:px-3"
-                  >
+                <div
+                  key={`${product.number}-${index}-${application}`}
+                  className="group flex items-center justify-between border-b border-slate-300 py-7 transition hover:px-3"
+                >
 
-                    <div className="flex items-center gap-7">
+                  <div className="flex items-center gap-7">
 
-                      <span className="text-xs font-semibold text-slate-400">
-                        {String(index + 1).padStart(
-                          2,
-                          "0"
-                        )}
-                      </span>
+                    <span className="text-xs font-semibold text-slate-400">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
 
-                      <span className="text-xl font-medium">
-                        {application}
-                      </span>
-
-                    </div>
-
-                    <span className="text-xl text-slate-300 transition group-hover:translate-x-1 group-hover:text-blue-600">
-                      →
+                    <span className="text-xl font-medium">
+                      {application}
                     </span>
 
                   </div>
 
-                )
-              )}
+                  <span className="text-xl text-slate-300 transition group-hover:translate-x-1 group-hover:text-blue-600">
+                    →
+                  </span>
+
+                </div>
+
+              ))}
 
             </div>
 
@@ -750,3 +780,4 @@ export default async function ProductDetailPage({
     </main>
   );
 }
+

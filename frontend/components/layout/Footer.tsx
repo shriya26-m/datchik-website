@@ -342,7 +342,7 @@ export default function Footer() {
             </Link>
 
             <Link
-              href="/terms-conditions"
+              href="terms-and-conditions"
               className="transition hover:text-white"
             >
               Terms & Conditions

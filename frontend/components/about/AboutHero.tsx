@@ -1,10 +1,8 @@
-
 "use client";
 
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ArrowDownRight,
   ArrowLeft,
   ArrowRight,
 } from "lucide-react";
@@ -65,29 +63,38 @@ export default function AboutHero() {
 
   return (
     <section className="relative min-h-[720px] overflow-hidden bg-slate-950 text-white">
-
       {/* ================================================= */}
       {/* BACKGROUND IMAGE */}
       {/* ================================================= */}
 
       <div className="absolute inset-0">
         <Image
-          src="/images/about/about-hero.png"
+          src="/images/about/ourstory.png"
           alt="Datchik Electronics"
           fill
           priority
-          className="object-cover"
+          sizes="100vw"
+          className="object-cover object-center"
         />
       </div>
 
       {/* ================================================= */}
-      {/* DARK TRANSPARENT OVERLAY */}
+      {/* DARK OVERLAY */}
       {/* ================================================= */}
 
-      <div className="absolute inset-0 bg-slate-950/35" />
+      <div className="absolute inset-0 bg-slate-950/55" />
 
-      {/* Blue gradient */}
-      <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-slate-950/50" />
+      {/* ================================================= */}
+      {/* LEFT DARK GRADIENT */}
+      {/* ================================================= */}
+
+      <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-950/35" />
+
+      {/* ================================================= */}
+      {/* BOTTOM GRADIENT */}
+      {/* ================================================= */}
+
+      <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-slate-950/90 to-transparent" />
 
       {/* ================================================= */}
       {/* BLUE GLOW */}
@@ -115,13 +122,13 @@ export default function AboutHero() {
       {/* ================================================= */}
 
       <div className="relative z-10 mx-auto flex min-h-[720px] max-w-7xl items-center px-6 py-24">
-
         <div className="w-full">
 
-          {/* ================= BREADCRUMB ================= */}
+          {/* ================================================= */}
+          {/* BREADCRUMB */}
+          {/* ================================================= */}
 
           <div className="mb-12 flex items-center gap-3 text-sm text-slate-400">
-
             <Link
               href="/"
               className="transition hover:text-white"
@@ -134,13 +141,13 @@ export default function AboutHero() {
             <span className="text-sky-400">
               About
             </span>
-
           </div>
 
-          {/* ================= SLIDER ================= */}
+          {/* ================================================= */}
+          {/* SLIDER */}
+          {/* ================================================= */}
 
           <AnimatePresence mode="wait">
-
             <motion.div
               key={currentSlide}
               initial={{
@@ -161,47 +168,38 @@ export default function AboutHero() {
               }}
               className="max-w-4xl"
             >
-
-              {/* Small Label */}
+              {/* ================================================= */}
+              {/* SMALL LABEL */}
+              {/* ================================================= */}
 
               <div className="mb-7 inline-flex items-center gap-3 rounded-full border border-sky-400/20 bg-sky-400/10 px-5 py-2.5 backdrop-blur-md">
-
                 <span className="h-2 w-2 animate-pulse rounded-full bg-sky-400" />
 
                 <span className="text-xs font-semibold uppercase tracking-[4px] text-sky-300">
                   {slide.smallText}
                 </span>
-
               </div>
 
-              {/* Heading */}
+              {/* ================================================= */}
+              {/* HEADING */}
+              {/* ================================================= */}
 
               <h1 className="text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-8xl">
-
                 {slide.title}
 
                 <span className="mt-3 block bg-gradient-to-r from-sky-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
-
                   {slide.highlight}
-
                 </span>
-
               </h1>
 
-              {/* Description */}
+              {/* ================================================= */}
+              {/* DESCRIPTION */}
+              {/* ================================================= */}
 
               <p className="mt-8 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-
                 {slide.description}
-
               </p>
-
-              {/* ================= ACTION ================= */}
-
-             
-
             </motion.div>
-
           </AnimatePresence>
 
           {/* ================================================= */}
@@ -210,12 +208,9 @@ export default function AboutHero() {
 
           <div className="mt-16 flex items-center justify-between">
 
-            {/* ================= DOTS ================= */}
-
+            {/* DOTS */}
             <div className="flex items-center gap-3">
-
               {slides.map((_, index) => (
-
                 <button
                   key={index}
                   type="button"
@@ -227,24 +222,18 @@ export default function AboutHero() {
                       : "w-2 bg-white/30 hover:bg-white/60"
                   }`}
                 />
-
               ))}
-
             </div>
 
-            {/* ================= ARROWS ================= */}
-
+            {/* ARROWS */}
             <div className="flex gap-3">
-
               <button
                 type="button"
                 onClick={previousSlide}
                 aria-label="Previous slide"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 backdrop-blur-md transition-all duration-300 hover:border-sky-400 hover:bg-sky-400 hover:text-slate-950"
               >
-
                 <ArrowLeft size={18} />
-
               </button>
 
               <button
@@ -253,17 +242,11 @@ export default function AboutHero() {
                 aria-label="Next slide"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 backdrop-blur-md transition-all duration-300 hover:border-sky-400 hover:bg-sky-400 hover:text-slate-950"
               >
-
                 <ArrowRight size={18} />
-
               </button>
-
             </div>
-
           </div>
-
         </div>
-
       </div>
 
       {/* ================================================= */}
@@ -271,7 +254,6 @@ export default function AboutHero() {
       {/* ================================================= */}
 
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-slate-950 to-transparent" />
-
     </section>
   );
 }
