@@ -2,7 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { FiArrowUpRight, FiPhone, FiMail, FiMapPin } from "react-icons/fi";
+import {
+  FiArrowUpRight,
+  FiPhone,
+  FiMail,
+  FiMapPin,
+} from "react-icons/fi";
 
 import {
   FaFacebookF,
@@ -16,11 +21,26 @@ import {
 ========================= */
 
 const quickLinks = [
-  { name: "Home", href: "/" },
-  { name: "About", href: "/about" },
-  { name: "Products", href: "/products" },
-  { name: "Services", href: "/services" },
-  { name: "Contact", href: "/contact" },
+  {
+    name: "Home",
+    href: "/",
+  },
+  {
+    name: "About",
+    href: "/about",
+  },
+  {
+    name: "Products",
+    href: "/products",
+  },
+  {
+    name: "Services",
+    href: "/services",
+  },
+  {
+    name: "Contact",
+    href: "/contact",
+  },
 ];
 
 /* =========================
@@ -41,39 +61,12 @@ const products = [
     href: "/products/smart-solutions",
   },
   {
-    name: "Body Massage & Wellness",
-    href: "/products/body-massage",
+    name: "Body Massager",
+    href: "/products/smart-solutions/body-massager-kit",
   },
   {
     name: "Lighting Solutions",
     href: "/products/lighting",
-  },
-];
-
-/* =========================
-   SERVICES
-========================= */
-
-const services = [
-  {
-    name: "Smart IoT Solutions",
-    href: "/services/smart-iot",
-  },
-  {
-    name: "PCB Designing & Layout",
-    href: "/services/pcb-design",
-  },
-  {
-    name: "Embedded Development",
-    href: "/services/embedded-development",
-  },
-  {
-    name: "UX/UI Development",
-    href: "/services/ui-ux",
-  },
-  {
-    name: "Prototype Assembly",
-    href: "/services/prototype-assembly",
   },
 ];
 
@@ -120,16 +113,16 @@ export default function Footer() {
       ========================= */}
 
       <div className="relative mx-auto max-w-7xl px-6 py-20">
-        <div className="grid  lg:grid-cols-5">
+        <div className="grid lg:grid-cols-5">
           {/* =========================
               COMPANY
           ========================= */}
 
           <div className="lg:col-span-2">
-            <Link href="/" aria-label="Datchick Electronics Home">
+            <Link href="/" aria-label="Datchik Electronics Home">
               <Image
                 src="/images/logo/datchiklogo.png"
-                alt="Datchick Electronics"
+                alt="Datchik Electronics"
                 width={170}
                 height={60}
                 className="rounded-xl p-2"
@@ -156,7 +149,7 @@ export default function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Datchick Electronics on ${social.name}`}
+                    aria-label={`Datchik Electronics on ${social.name}`}
                     title={social.name}
                     className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-blue-600 hover:text-white"
                   >
@@ -172,7 +165,9 @@ export default function Footer() {
           ========================= */}
 
           <div>
-            <h3 className="mb-6 text-xl font-semibold">Quick Links</h3>
+            <h3 className="mb-6 text-xl font-semibold">
+              Quick Links
+            </h3>
 
             <ul className="space-y-4">
               {quickLinks.map((item) => (
@@ -198,7 +193,9 @@ export default function Footer() {
           ========================= */}
 
           <div>
-            <h3 className="mb-6 text-xl font-semibold">Products</h3>
+            <h3 className="mb-6 text-xl font-semibold">
+              Products
+            </h3>
 
             <ul className="space-y-4">
               {products.map((product) => (
@@ -224,103 +221,58 @@ export default function Footer() {
           ========================= */}
 
           <div>
-            <h3 className="mb-6 text-xl font-semibold">Contact</h3>
+            <h3 className="mb-6 text-xl font-semibold">
+              Contact
+            </h3>
 
             <div className="space-y-6 text-slate-300">
-              {/* Address */}
+              {/* ADDRESS */}
 
               <div className="flex items-start gap-3">
-                <FiMapPin className="mt-1 shrink-0 text-blue-400" size={18} />
+                <FiMapPin
+                  className="mt-1 shrink-0 text-blue-400"
+                  size={18}
+                />
 
                 <p className="leading-7">
-                  H-96,Sector-63, Noida-201301 ,Uttar Pradesh, India
+                  H-96, Sector-63, Noida-201301,
+                  Uttar Pradesh, India
                 </p>
               </div>
 
-              {/* Phone */}
+              {/* PHONE */}
 
               <a
                 href="tel:+917307290418"
                 className="flex items-center gap-3 transition hover:text-white"
               >
-                <FiPhone className="shrink-0 text-blue-400" size={18} />
+                <FiPhone
+                  className="shrink-0 text-blue-400"
+                  size={18}
+                />
 
                 <span>+91 7307290418</span>
               </a>
 
-              {/* Email */}
+              {/* EMAIL */}
 
               <a
-                href="datchikelectronics@gmail.com"
-                className="flex items-center gap-2 transition hover:text-white"
+                href="https://mail.google.com/mail/u/0/#search/datchikelectronics%40gmail.com"
+                className="flex items-center gap-3 transition hover:text-white"
               >
-                <FiMail className="shrink-0 text-blue-400" size={18} />
+                <FiMail
+                  className="shrink-0 text-blue-400"
+                  size={18}
+                />
 
-                <span className="break-all">datchikelectronics@gmail.com</span>
+                <span className="break-all">
+                  datchikelectronics@gmail.com
+                </span>
               </a>
             </div>
           </div>
         </div>
       </div>
-
-      {/* =========================
-          SERVICES
-      ========================= */}
-
-      {/* <div className="relative border-t border-white/10">
-
-        <div className="mx-auto max-w-7xl px-6 py-10">
-
-          <div className="grid gap-8 md:grid-cols-2">
-
-            <div>
-
-              <h3 className="mb-5 text-sm font-semibold uppercase tracking-wider text-slate-400">
-                Engineering Services
-              </h3>
-
-              <div className="flex flex-wrap gap-x-6 gap-y-3">
-
-                {services.map((service) => (
-
-                  <Link
-                    key={service.name}
-                    href={service.href}
-                    className="text-sm text-slate-400 transition hover:text-cyan-400"
-                  >
-                    {service.name}
-                  </Link>
-
-                ))}
-
-              </div>
-
-            </div>
-
-            <div className="md:text-right">
-
-              <h3 className="mb-5 text-sm font-semibold uppercase tracking-wider text-slate-400">
-                Need a Custom Solution?
-              </h3>
-
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 transition hover:text-cyan-300"
-              >
-
-                Discuss Your Requirement
-
-                <FiArrowUpRight />
-
-              </Link>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div> */}
 
       {/* =========================
           BOTTOM BAR
@@ -329,11 +281,13 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-sm text-slate-400 md:flex-row">
           <p className="text-center md:text-left">
-            © {new Date().getFullYear()} Datchik Electronics Pvt. Ltd. All
-            Rights Reserved.
+            © {new Date().getFullYear()} Datchik Electronics Pvt.
+            Ltd. All Rights Reserved.
           </p>
 
           <div className="flex gap-6">
+            {/* PRIVACY POLICY */}
+
             <Link
               href="/privacy-policy"
               className="transition hover:text-white"
@@ -341,8 +295,10 @@ export default function Footer() {
               Privacy Policy
             </Link>
 
+            {/* TERMS & CONDITIONS */}
+
             <Link
-              href="terms-and-conditions"
+              href="/terms-and-conditions"
               className="transition hover:text-white"
             >
               Terms & Conditions
@@ -371,3 +327,4 @@ export default function Footer() {
     </footer>
   );
 }
+
