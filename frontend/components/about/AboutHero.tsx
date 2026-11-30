@@ -69,7 +69,7 @@ export default function AboutHero() {
 
       <div className="absolute inset-0">
         <Image
-          src="/images/about/ourstory.png"
+          src="/images/about/image.png"
           alt="Datchik Electronics"
           fill
           priority
