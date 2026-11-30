@@ -43,27 +43,68 @@ export default function CompanyStory() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
+
             {/* Image container */}
-            <div className="relative w-full overflow-hidden rounded-[36px] bg-slate-50">
+            <div className="relative  w-full  overflow-hidden rounded-[36px] bg-slate-50">
               <Image
-                src="/images/about/ourstory.png"
+                src="/images/about/image.png"
                 alt="Datchik Electronics"
                 width={1536}
-                height={1024}
+                height={2524}
                 priority
-                className="h-auto w-full object-contain transition duration-700 hover:scale-[1.02]"
+                className=" h-[500px] w-full object-contain transition duration-700 hover:scale-[1.02]"
               />
-
-              {/* Bottom overlay */}
+            {/* Bottom overlay */}
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent" />
             </div>
-
             {/* Large number */}
             <div className="absolute -bottom-10 -right-6 hidden lg:block">
-              <span className="text-[180px] font-black leading-none text-slate-100">
-                01
-              </span>
             </div>
+
+           
+            <div className="space-y-4 mt-3">
+            <div>
+    <h2 className="text-3xl font-bold text-slate-900">
+      Featured Media Coverage
+    </h2>
+  </div>
+  <div>
+    <p className="text-base leading-8 font-bold text-slate-600">
+      Datchik Electronics Featured on TV9 Bharatvarsh
+    </p>
+    <p className="font-semibold text-slate-600">
+      Watch the coverage to learn more about Datchik Electronics and our work.
+    </p>
+      {/* VIDEO SECTION */}
+        <div className="relative  w-full rounded-[36px]">
+          <video
+            className="h-[500px] w-[600px] pb-0.5 rounded-xl"
+            autoPlay
+            muted
+            loop
+            playsInline
+            controls
+            preload="metadata"
+          >
+            <source src="/videos/my_video1.mp4" type="video/mp4" />
+            Your browser does not support video.
+          </video>
+        </div>
+
+
+    <p className="mt-2 text-base leading-8 text-slate-600">
+      We are pleased to share a media feature of Datchik Electronics Private Limited on TV9 Bharatvarsh.
+    </p>
+
+    <p className="mt-2 text-base leading-8 text-slate-600">
+      The coverage offers an opportunity to showcase our work, engineering capabilities and commitment to developing innovative electronic solutions across Embedded Systems, Smart IoT, Healthcare Electronics and Lighting Solutions.
+    </p>
+
+    <p className="mt-2 text-base leading-8 text-slate-600">
+      At Datchik Electronics, we continue to focus on technology-driven development, practical innovation and delivering reliable solutions for evolving industry requirements.
+    </p>
+  </div>
+</div>
           </motion.div>
 
           {/* CONTENT */}
@@ -72,6 +113,8 @@ export default function CompanyStory() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
+            className="mb-auto"
+            
           >
             <p className="text-sm font-semibold uppercase tracking-[3px] text-blue-600">
               Datchik Electronics Private Limited
@@ -143,5 +186,6 @@ export default function CompanyStory() {
       </div>
     </section>
   );
+
 }
 
