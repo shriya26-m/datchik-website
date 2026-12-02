@@ -8,11 +8,12 @@ const products = {
   ====================================================== */
 
   "biomedical/orthopaedic-heat-belt": {
+
     number: "01",
     name: "Orthopaedic Heat Belt",
     category: "Biomedical",
     label: "Healthcare Electronics",
-    image: "/images/products/biomedical/heat-belt.png",
+    image: "/images/products/biomedical/heat-belt.jpeg",
     description:
       "A practical electronic heating solution designed for orthopaedic and wellness applications.",
     applications: [
@@ -28,7 +29,7 @@ const products = {
     name: "BP Monitor",
     category: "Biomedical",
     label: "Healthcare Electronics",
-    image: "/images/products/biomedical/bp-monitor.jpg",
+    image: "/images/products/biomedical/bp-monitor.jpeg",
     description:
       "An electronic blood pressure monitoring solution designed for convenient measurement applications.",
     applications: [
@@ -44,7 +45,7 @@ const products = {
     name: "Thermometer",
     category: "Biomedical",
     label: "Healthcare Electronics",
-    image: "/images/products/biomedical/thermometer.jpg",
+    image: "/images/products/biomedical/thermometer.jpeg",
     description:
       "A compact electronic temperature measurement solution for everyday applications.",
     applications: [
@@ -60,7 +61,7 @@ const products = {
     name: "IR Meter",
     category: "Biomedical",
     label: "Healthcare Electronics",
-    image: "/images/products/biomedical/ir-meter.jpg",
+    image: "/images/products/biomedical/ir-meter.jpeg",
     description:
       "An infrared-based electronic measurement solution designed for practical monitoring applications.",
     applications: [
@@ -86,6 +87,120 @@ const products = {
       "Comfort applications",
     ],
   },
+ 
+"biomedical/therapeutic": {
+  number: "06",
+  name: "Therapeutic Support Belt",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/therapeutic.jpeg",
+  description:
+    "Experience enhanced comfort and everyday support with the Therapeutic Support Belt. Designed to provide soothing warmth and targeted support, it offers a convenient wellness solution for daily relaxation, comfort, and personal care.",
+  applications: [
+    "Everyday body comfort and support",
+    "Soothing warmth for relaxation",
+    "Targeted support for the waist and back",
+    "Personal wellness and self-care",
+    "Home-based comfort applications",
+    "Daily relaxation routines",
+    "Convenient personal care",
+  ],
+},
+
+"biomedical/knee-c": {
+  number: "07",
+  name: "Knee Cap",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/knee-c.jpeg",
+  description:
+  "Experience enhanced comfort, protection, and flexibility with our Advanced Knee Cap. Specially designed to provide effective knee support and balanced compression, it helps improve joint stability while allowing natural movement. Its soft, stretchable, and ergonomic design ensures a secure and comfortable fit during daily activities, exercise, sports, and physical movement. Combining durability with everyday comfort, it is an ideal choice for maintaining an active and confident lifestyle.",
+  applications: [
+  "Knee joint support and stability",
+  "Sports and fitness activities",
+  "Walking, running, and exercise",
+  "Everyday mobility and physical activities",
+  "Mild knee strain and compression support",
+  "Post-workout comfort and recovery",
+  "Support during prolonged standing and movement",
+],
+},
+
+"biomedical/knee-s": {
+  number: "08",
+  name: "Knee Support Sleeves",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/knee-s.jpeg",
+  description:
+  "Experience enhanced comfort, stability, and flexibility with our Knee Support Sleeves. Designed to provide gentle compression and reliable knee support, they help support joint movement during daily activities, sports, and workouts. Their lightweight, stretchable, and ergonomic design ensures a snug fit while allowing natural movement. Ideal for active lifestyles, they combine comfort, flexibility, and dependable support for everyday use.",
+  applications: [
+  "Everyday knee comfort and support",
+  "Knee joint stability and flexibility",
+  "Sports and fitness activities",
+  "Walking, running, and workouts",
+  "Gentle compression during physical activities",
+  "Support during prolonged standing",
+  "Daily mobility and active lifestyle",
+],
+},
+
+"biomedical/posture": {
+  number: "09",
+  name: "Posture Support Belt",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/posture.jpeg",
+  description:
+  "Improve your posture and experience enhanced back support with our Posture Support Belt. Designed to encourage proper spinal alignment and provide comfortable support to the upper back and shoulders, it helps reduce postural strain during everyday activities. Its lightweight, adjustable, and ergonomic design ensures a secure fit while allowing comfortable movement. Ideal for daily use, office work, and prolonged sitting, it combines comfort, flexibility, and support for better posture and confidence.",
+applications: [
+  "Daily posture correction and support",
+  "Upper back and shoulder support",
+  "Spinal alignment assistance",
+  "Support during prolonged sitting",
+  "Office and desk work activities",
+  "Comfort during everyday activities",
+  "Posture support during daily routines",
+],
+},
+
+"biomedical/pulse": {
+  number: "10",
+  name: "Pulse Oximeter",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/pulse.jpeg",
+  description:
+  "Monitor your blood oxygen levels and pulse rate with our Digital Pulse Oximeter, designed for quick, convenient, and non-invasive health monitoring. Using advanced sensor technology, it provides SpO₂ and pulse rate readings within seconds through a clear digital display. Its compact, lightweight, and user-friendly design makes it suitable for home healthcare, clinical environments, and everyday wellness monitoring. Combining accuracy, convenience, and portability, it offers a simple way to keep track of essential health readings.",
+ applications: [
+  "Blood oxygen saturation (SpO₂) monitoring",
+  "Heart rate and pulse rate measurement",
+  "Routine home health monitoring",
+  "Patient monitoring in healthcare facilities",
+  "Personal wellness and fitness monitoring",
+  "Quick and non-invasive health assessments",
+  "Portable health monitoring during daily activities",
+],
+},
+
+"biomedical/hot-cold": {
+  number: "11",
+  name: "Reusable Hot & Cold Pack",
+  category: "Biomedical",
+  label: "Wellness Electronics",
+  image: "/images/products/biomedical/hot-cold.jpeg",
+  description:
+  "Experience convenient comfort and soothing relief with our Reusable Hot & Cold Pack, designed to provide both heat and cold therapy for everyday care. Its versatile design helps soothe tired muscles, ease minor swelling, and provide targeted comfort to different areas of the body. Easy to use, flexible, and reusable, it offers a practical solution for home care, post-workout recovery, and daily wellness routines. Combining convenience, durability, and comfort, it is an ideal addition to your personal care essentials.",
+  applications: [
+  "Hot and cold therapy for everyday care",
+  "Soothing comfort for tired muscles",
+  "Cold therapy for minor swelling",
+  "Post-workout muscle recovery",
+  "Targeted comfort for different body areas",
+  "Home-based personal care and wellness",
+  "Reusable therapy for daily comfort",
+],
+},
 
   /* =====================================================
      BODY MASSAGE — OLD ROUTE SUPPORT
@@ -113,7 +228,7 @@ const products = {
 
   "gas-detector/lel-display": {
     number: "01",
-    name: "LEL Gas Detector with Display",
+    name: "LEL Gas Detector with Display Kit",
     category: "Gas Detection",
     label: "Safety & Monitoring",
     image: "/images/products/gas-detector/lel-display.jpeg",
@@ -129,7 +244,7 @@ const products = {
 
   "gas-detector/lel-no-display": {
     number: "02",
-    name: "LEL Gas Detector without Display",
+    name: "LEL Gas Detector without Display Kit",
     category: "Gas Detection",
     label: "Safety & Monitoring",
     image: "/images/products/gas-detector/lel-no-display.jpg",

@@ -41,6 +41,10 @@ const quickLinks = [
     name: "Contact",
     href: "/contact",
   },
+  {
+    name: "event",
+    href: "/event",
+  },
 ];
 
 /* =========================

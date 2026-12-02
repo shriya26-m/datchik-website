@@ -53,6 +53,35 @@ const productCategories = [
         name: "IR Meter",
         href: "/products/biomedical/ir-meter",
       },
+      {
+        name: "Boby Massager",
+        href: "/products/biomedical/body-massager",
+      },
+      {
+        name: "Therapeutic Support Belt",
+        href: "/products/biomedical/therapeutic",
+      },
+      {
+        name: "Knee Cap",
+        href: "/products/biomedical/knee-c",
+      },
+      {
+        name: "Knee Support Sleeves",
+        href: "/products/biomedical/knee-s",
+      },
+      {
+        name: "Posture support Belt",
+        href: "/products/biomedical/posture",
+      },
+      
+      {
+        name: "Pulse Oximeter",
+        href: "/products/biomedical/pulse",
+      },
+      {
+        name: "Reusable Hot & Cold Pack",
+        href: "/products/biomedical/hot-cold",
+      },
     ],
   },
 
@@ -60,11 +89,11 @@ const productCategories = [
     name: "Gas Detection",
     products: [
       {
-        name: "LEL Gas Detector with Display",
+        name: "LEL Gas Detector with Display Kit",
         href: "/products/gas-detector/lel-display",
       },
       {
-        name: "LEL Gas Detector without Display",
+        name: "LEL Gas Detector without Display Kit",
         href: "/products/gas-detector/lel-no-display",
       },
     ],
@@ -111,15 +140,15 @@ const smartSolutionProducts = [
     href: "/products/smart-solutions/dc-orthopaedic-kit",
   },
   {
-    name: "Towel Warmer Controller",
+    name: "Towel Warmer Controller Kit",
     href: "/products/smart-solutions/towel-warmer-controller",
   },
   {
-    name: "Coffee Dispenser Controller",
+    name: "Coffee Dispenser Controller Kit",
     href: "/products/smart-solutions/coffee-dispenser-kit",
   },
   {
-    name: "Body Massager Controller",
+    name: "Body Massager Controller Kit",
     href: "/products/smart-solutions/body-massager-kit",
   },
 ];
@@ -251,17 +280,17 @@ export default function Navbar() {
             LOGO
         ================================================== */}
 
-        <Link href="/" onClick={closeAllMenus}>
-          <Image
-            src="/images/logo/datchiklogo.png"
-            alt="Datchik Electronics"
-            width={180}
-            height={60}
-            priority
-            loading="eager"
-            className="h-14 w-auto object-contain"
-          />
-        </Link>
+       <Link href="/" onClick={closeAllMenus}>
+  <Image
+  src="/images/logo/datchiklogo.png"
+  alt="Datchik Electronics"
+  width={180}
+  height={60}
+  priority
+  loading="eager"
+  className="h-14 w-auto object-contain"
+/>
+</Link>
 
         {/* =================================================
             DESKTOP NAVIGATION
@@ -624,6 +653,14 @@ export default function Navbar() {
             Contact
           </Link>
 
+          <Link
+            href="/event"
+            onClick={closeAllMenus}
+            className="rounded-lg px-4 py-2 text-[15px] font-medium text-slate-700 transition hover:bg-sky-500 hover:text-white"
+          >
+            Event & Media
+          </Link>
+
         </nav>
 
         {/* =================================================
@@ -971,6 +1008,10 @@ export default function Navbar() {
             >
               Contact
             </Link>
+
+           
+
+
 
             {/* GET QUOTE */}
 

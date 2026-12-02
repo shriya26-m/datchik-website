@@ -287,11 +287,11 @@ function ContactForm() {
                   </option>
 
                   <option value="LEL Gas Detector with Display">
-                    LEL Gas Detector with Display
+                    LEL Gas Detector with Display 
                   </option>
 
                   <option value="LEL Gas Detector without Display">
-                    LEL Gas Detector without Display
+                    LEL Gas Detector without Display 
                   </option>
 
                   <option value="Towel Warmer Controller Kit">

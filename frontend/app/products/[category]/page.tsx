@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 const categories = {
   /* =====================================================
-     BIOMEDICAL
+     
   ====================================================== */
 
   biomedical: {
@@ -16,28 +16,28 @@ const categories = {
       {
         name: "Orthopaedic Heat Belt",
         slug: "orthopaedic-heat-belt",
-        image: "/images/products/biomedical/heat-belt.png",
+        image: "/images/products/biomedical/heat-belt.jpeg",
         description:
           "Electronic heating solution for wellness applications.",
       },
       {
         name: "BP Monitor",
         slug: "bp-monitor",
-        image: "/images/products/biomedical/bp-monitor.jpg",
+        image: "/images/products/biomedical/bp-monitor.jpeg",
         description:
           "Electronic blood pressure monitoring solution.",
       },
       {
         name: "Thermometer",
         slug: "thermometer",
-        image: "/images/products/biomedical/thermometer.jpg",
+        image: "/images/products/biomedical/thermometer.jpeg",
         description:
           "Compact electronic temperature measurement solution.",
       },
       {
         name: "IR Meter",
         slug: "ir-meter",
-        image: "/images/products/biomedical/ir-meter.jpg",
+        image: "/images/products/biomedical/ir-meter.jpeg",
         description:
           "Infrared-based electronic measurement solution.",
       },
@@ -48,6 +48,49 @@ const categories = {
         description:
           "Electronic wellness product for massage applications.",
       },
+      {
+        name: "Therapeutic Support Belt",
+        slug: "Therapeutic",
+        image: "/images/products/biomedical/therapeutic.jpeg",
+        description:
+        "Experience enhanced comfort and everyday support with the Therapeutic Support Belt. Designed to provide soothing warmth and targeted support, it offers a convenient wellness solution for daily relaxation, comfort, and personal care.",
+      },
+      {
+        name: "Knee Cap",
+        slug: "knee-cap",
+        image: "/images/products/biomedical/knee-c.jpeg",
+        description:
+        "Experience enhanced comfort, protection, and flexibility with our Advanced Knee Cap. Specially designed to provide effective knee support and balanced compression, it helps improve joint stability while allowing natural movement. Its soft, stretchable, and ergonomic design ensures a secure and comfortable fit during daily activities, exercise, sports, and physical movement. Combining durability with everyday comfort, it is an ideal choice for maintaining an active and confident lifestyle.",
+      },
+      {
+        name: "Knee Support Sleeves",
+        slug: "knee-s",
+        image: "/images/products/biomedical/knee-s.jpeg",
+        description:
+        "Experience enhanced comfort, stability, and flexibility with our Knee Support Sleeves. Designed to provide gentle compression and reliable knee support, they help support joint movement during daily activities, sports, and workouts. Their lightweight, stretchable, and ergonomic design ensures a snug fit while allowing natural movement. Ideal for active lifestyles, they combine comfort, flexibility, and dependable support for everyday use.",
+      },
+      {
+        name: "Posture Support Belt",
+        slug: "posture",
+        image: "/images/products/biomedical/posture.jpeg",
+        description:
+        "Improve your posture and experience enhanced back support with our Posture Support Belt. Designed to encourage proper spinal alignment and provide comfortable support to the upper back and shoulders, it helps reduce postural strain during everyday activities. Its lightweight, adjustable, and ergonomic design ensures a secure fit while allowing comfortable movement. Ideal for daily use, office work, and prolonged sitting, it combines comfort, flexibility, and support for better posture and confidence.",
+      },
+      {
+        name: "Pulse Oximeter",
+        slug: "pulse",
+        image: "/images/products/biomedical/pulse.jpeg",
+        description:
+        "Monitor your blood oxygen levels and pulse rate with our Digital Pulse Oximeter, designed for quick, convenient, and non-invasive health monitoring. Using advanced sensor technology, it provides SpO₂ and pulse rate readings within seconds through a clear digital display. Its compact, lightweight, and user-friendly design makes it suitable for home healthcare, clinical environments, and everyday wellness monitoring. Combining accuracy, convenience, and portability, it offers a simple way to keep track of essential health readings.",
+      },
+      {
+        name: "Reusable Hot & Cold Pack",
+        slug: "hot-cold",
+        image: "/images/products/biomedical/hot-cold.jpeg",
+        description:
+        "Experience convenient comfort and soothing relief with our Reusable Hot & Cold Pack, designed to provide both heat and cold therapy for everyday care. Its versatile design helps soothe tired muscles, ease minor swelling, and provide targeted comfort to different areas of the body. Easy to use, flexible, and reusable, it offers a practical solution for home care, post-workout recovery, and daily wellness routines. Combining convenience, durability, and comfort, it is an ideal addition to your personal care essentials.",
+      }
+  
     ],
   },
 

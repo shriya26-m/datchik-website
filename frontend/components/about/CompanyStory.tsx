@@ -61,48 +61,43 @@ export default function CompanyStory() {
             <div className="absolute -bottom-10 -right-6 hidden lg:block">
             </div>
 
-           
-            <div className="space-y-4 mt-3">
-            <div>
-    <h2 className="text-3xl font-bold text-slate-900">
-      Featured Media Coverage
-    </h2>
-  </div>
-  <div>
-    <p className="text-base leading-8 font-bold text-slate-600">
+
+            <div className="space-y-3 mt-24">
+  <h2 className="text-3xl  font-bold text-blue-900 ">
+    Featured Media Coverage
+  </h2>
+
+  <div className="space-y-2">
+    <p className="text-xl leading-8  font-bold text-black-600">
       Datchik Electronics Nationally Featured on TV9 Bharatvarsh
     </p>
-    <p className="font-semibold text-slate-600">
+    <p className="font-semibold  text-black-600">
       Watch the coverage to learn more about Datchik Electronics and our work.
     </p>
-      {/* VIDEO SECTION */}
-        <div className="relative  w-full rounded-[36px]">
-          <video
-            className="h-[500px] w-[600px] pb-0.5 rounded-xl"
-            autoPlay
-            muted
-            loop
-            playsInline
-            controls
-            preload="metadata"
-          >
-            <source src="/videos/my_video1.mp4" type="video/mp4" />
-            Your browser does not support video.
-          </video>
-        </div>
+  </div>
+  <a
+  href="https://www.linkedin.com/company/datchik-electronics/posts/?feedView=all"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-[#0A66C2] hover:text-[#004182]"
+>
+  VISIT ON LINKEDIN WEBSITE
+</a>
 
-
-    <p className="mt-2 text-base leading-8 text-slate-600">
-      We are pleased to share a media feature of Datchik Electronics Private Limited on TV9 Bharatvarsh.
-    </p>
-
-    <p className="mt-2 text-base leading-8 text-slate-600">
-      The coverage offers an opportunity to showcase our work, engineering capabilities and commitment to developing innovative electronic solutions across Embedded Systems, Smart IoT, Healthcare Electronics and Lighting Solutions.
-    </p>
-
-    <p className="mt-2 text-base leading-8 text-slate-600">
-      At Datchik Electronics, we continue to focus on technology-driven development, practical innovation and delivering reliable solutions for evolving industry requirements.
-    </p>
+  {/* VIDEO SECTION */}
+  <div className="w-full mt-7 max-w-3xl">
+    <video
+      className="w-full aspect-video rounded-xl object-cover"
+      autoPlay
+      muted
+      loop
+      playsInline
+      
+      preload="metadata"
+    >
+      <source src="/videos/my_video1.mp4" type="video/mp4" />
+      Your browser does not support video.
+    </video>
   </div>
 </div>
           </motion.div>
@@ -145,12 +140,12 @@ export default function CompanyStory() {
             </div>
 
             {/* Expertise line */}
-            <div className="mt-12 border-t border-slate-200 pt-8">
-              <p className="mb-6 text-sm font-semibold uppercase tracking-[3px] text-slate-400">
+            <div className="mb-30 border-t border-slate-200 pt-8">
+              <p className="mb-10 text-sm font-semibold uppercase tracking-[3px] text-slate-400">
                 Our Expertise
               </p>
 
-              <div className="flex flex-wrap gap-x-8 gap-y-4">
+              <div className="flex flex-wrap gap-x-8  gap-y-4">
                 {[
                   "Lighting",
                   "Embedded Systems",
@@ -172,6 +167,22 @@ export default function CompanyStory() {
               </div>
             </div>
 
+        {/* message */}
+    <div className="mt-60 space-y-6 text-lg leading-8 text-slate-600">
+    <p>
+      We are pleased to share a media feature of Datchik Electronics Private Limited on TV9 Bharatvarsh.
+    </p>
+
+    <p>
+      The coverage offers an opportunity to showcase our work, engineering capabilities and commitment to developing innovative electronic solutions across Embedded Systems, Smart IoT, Healthcare Electronics and Lighting Solutions.
+    </p>
+
+    <p>
+      At Datchik Electronics, we continue to focus on technology-driven development, practical innovation and delivering reliable solutions for evolving industry requirements.
+    </p>
+    </div>
+          {/* message */}
+
             {/* Link */}
             <motion.a
               href="/contact"
@@ -188,4 +199,3 @@ export default function CompanyStory() {
   );
 
 }
-

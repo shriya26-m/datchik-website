@@ -56,10 +56,10 @@ export default function Products() {
 
         {/* Product Cards */}
         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-4">
-          {products.map((item, index) => (
+          {products.map((item) => (
             <Link
               href="/products"
-              key={index}
+              key={item.title}
               className="group block overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-md transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl"
             >
               {/* Image */}
@@ -69,7 +69,7 @@ export default function Products() {
                   alt={item.title}
                   width={500}
                   height={400}
-                  className="h-64 w-full object-cover transition duration-700 group-hover:scale-110"
+                  className="h-56 w-full object-cover transition duration-700 group-hover:scale-110"
                 />
               </div>
 
@@ -83,7 +83,6 @@ export default function Products() {
                   {item.description}
                 </p>
 
-                {/* Learn More */}
                 <div className="mt-8 flex items-center gap-2 font-semibold text-blue-500 transition-all duration-300 group-hover:gap-4">
                   Learn More
                   <FaArrowRight />

@@ -42,6 +42,27 @@ export const productCategories = [
           "An infrared measurement device designed for practical temperature and measurement applications.",
         image: "/images/products/biomedical/ir-meter.jpg",
       },
+       {
+        slug: "ir-meter",
+        name: "IR Meter",
+        description:
+          "An infrared measurement device designed for practical temperature and measurement applications.",
+        image: "/images/products/biomedical/posture.jpeg",
+      },
+      {
+       slug: "therapeutic",
+       name: "Therapeutic Support Belt",
+       description:
+       "An electronic wellness product designed for practical massage and comfort applications.",
+       image: "/images/products/biomedical/therapeutic.jpeg",
+      },
+       {
+       slug: "knee-c",
+       name: "Knee Cap",
+       description:
+       "Experience enhanced comfort, protection, and flexibility with our Advanced Knee Cap. Specially designed to provide effective knee support and balanced compression, it helps improve joint stability while allowing natural movement. Its soft, stretchable, and ergonomic design ensures a secure and comfortable fit during daily activities, exercise, sports, and physical movement. Combining durability with everyday comfort, it is an ideal choice for maintaining an active and confident lifestyle.",
+       image: "/images/products/biomedical/knee-c.jpeg",
+      },
     ],
   },
 
