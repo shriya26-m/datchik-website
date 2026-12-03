@@ -1009,6 +1009,14 @@ export default function Navbar() {
               Contact
             </Link>
 
+            <Link
+              href="/event"
+              onClick={closeMenu}
+              className="border-b border-slate-100 py-4 font-medium text-slate-700"
+            >
+              Event & Media 
+            </Link>
+
            
 
 

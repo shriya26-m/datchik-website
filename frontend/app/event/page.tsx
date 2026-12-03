@@ -69,7 +69,7 @@ export default function EventsPage() {
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 md:grid-cols-2">
           <div>
-            <p className="mb-3 font-semibold uppercase tracking-widest text-sky-600">
+            <p className="mb-3 font-semibold text-2xl uppercase tracking-widest text-sky-600">
               Our Journey
             </p>
 
@@ -77,15 +77,15 @@ export default function EventsPage() {
               Innovation, Engineering & Recognition
             </h2>
 
-            <p className="mt-6 leading-8 text-slate-600">
-              At Datchik Electronics, we focus on developing innovative
-              electronic solutions through embedded engineering, PCB design, IoT
-              and product development.
+            <p className="mt-6 leading-8 text-lg text-slate-700">
+              At Datchik Electronics, we design and build electronic products, from embedded firmware and PCB design to IoT devices and full product development.
             </p>
 
-            <p className="mt-4 leading-8 text-slate-600">
-              This page showcases our company highlights, technology activities
-              and media presence.
+            <p className="mt-4 leading-8 text-lg text-slate-700">
+              Founded in 2021 in Noida, we turn ideas into working products. Explore our milestones, technology work and highlights below.
+            </p>
+            <p className="mt-4 leading-8 text-lg text-slate-700">
+              From showcasing our products at trade exhibitions and B2B buyer-seller meets to being featured on national media, this page captures the milestones, technology work and moments that mark our journey.
             </p>
           </div>
 
@@ -158,22 +158,19 @@ export default function EventsPage() {
       <section id="media" className="py-20">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-12 text-center">
-            <p className="font-semibold uppercase tracking-widest text-sky-600">
-              In The News
-            </p>
-
+          
             <h2 className="mt-3 text-3xl font-bold text-slate-900 md:text-4xl">
               Media Coverage
             </h2>
 
-            <p className="mt-4 text-slate-600">
-              Datchik Electronics featured in media.
+            <p className="mt-4 text-lg text-slate-600">
+              Datchik Electronics featured on national media.
             </p>
           </div>
 
           <div className="mx-auto max-w-4xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
             <div className="bg-slate-950 px-6 py-5 text-white">
-              <p className="text-sm font-semibold uppercase tracking-widest text-sky-400">
+              <p className="text-2xl font-semibold uppercase tracking-widest text-sky-400">
                 Media Recognition
               </p>
 
@@ -183,18 +180,17 @@ export default function EventsPage() {
             </div>
 
             <div className="p-8">
-              <p className="leading-8 text-slate-600">
-                Datchik Electronics Pvt Ltd was featured on TV9 Bharatvarsh.
-                Explore our media recognition and company journey.
+              <p className="leading-8 text-lg text-slate-600">
+                The TV9 Bharatvarsh media team visited Datchik Electronics Pvt Ltd and featured our company. Explore our media recognition and company journey.
               </p>
 
               <div className="mt-6 rounded-xl bg-slate-50 p-6 text-center">
-                <p className="text-lg font-bold text-slate-900">
-                  Featured Media TV9 Bharatvarsh Coverage
+                <p className="text-xl font-bold text-slate-900">
+                  Featured on TV9 Bharatvarsh
                 </p>
 
-                <p className="mt-2 text-sm text-slate-500">
-                  Media Feature – Datchik Electronics Pvt Ltd
+                <p className="mt-2 text-lg  text-slate-500">
+                  Media Feature – Datchik Electronics Pvt Ltd Company 15th of Oct 2026
                 </p>
               </div>
 
@@ -206,7 +202,6 @@ export default function EventsPage() {
                   muted
                   loop
                   playsInline
-                  controls
                   preload="metadata"
                 >
                   <source src="/videos/my_video1.mp4" type="video/mp4" />
