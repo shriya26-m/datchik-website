@@ -518,6 +518,94 @@ applications: [
       "Interior lighting",
     ],
   },
+
+  "lighting/slim-led-batten": {
+  number: "07",
+  name: "Slim Led Batten",
+  category: "Lighting",
+  label: "Slim Design | Energy Efficient | Long Life | Low Power Consumption | Uniform Lighting",
+  image: "/images/products/lighting/slim.png",
+  description:
+    "Energy-efficient Slim LED Batten offering bright, uniform illumination with a sleek design for homes and offices.",
+  applications: [
+    "Homes & Residential Spaces",
+    "Offices & Workstations",
+    "Commercial Buildings",
+    "Shops & Showrooms",
+    "Hospitals & Clinics",
+    "Schools & Educational Institutions",
+    "Corridors & Hallways",
+  ],
+},
+ "lighting/cob-led-spot-light": {
+  number: "08",
+  name: "Cob-Led-Spot-Light",
+  category: "Lighting",
+  label: "High Brightness | Energy Efficient | Focused Lighting | Long Life | Low Power Consumption | Compact Design",
+  image: "/images/products/lighting/cobled.png",
+  description:"COB LED Spot Light delivers focused, bright illumination with high efficiency and a modern design.",
+  applications: [
+    "Homes & Residential Spaces",
+    "Hotels & Restaurants",
+    "Retail Stores & Showrooms",
+    "Offices & Commercial Spaces",
+    "Interior Decoration",
+    "Interior Decoration",
+    "Corridors & Hallways",
+  ],
+},
+"lighting/led-strip-light": {
+  number: "09",
+  name: "Led Strip Light",
+  category: "Lighting",
+  label: "Flexible Design | Energy Efficient | Low Power Consumption | Long Life | Easy Installation | Decorative Lighting",
+  image: "/images/products/lighting/strip.png",
+  description:"Flexible LED Strip Light providing bright, energy-efficient illumination for decorative and accent lighting.",
+  applications: [
+  "Homes & Residential Spaces",
+  "Hotels & Restaurants",
+  "Retail Stores & Showrooms",
+  "Offices & Commercial Spaces",
+  "Ceiling & Cove Lighting",
+  "Decorative & Accent Lighting",
+  "Architectural Lighting",
+],
+},
+"lighting/solar-led-street-light": {
+  number: "10",
+  name: "Solar Led Street Light",
+  category: "Lighting",
+  label: "Solar Powered | Energy Efficient | Eco-Friendly | Weather Resistant | Long Life | Low Maintenance | Outdoor Lighting",
+  image: "/images/products/lighting/solarlight.png",
+  description:"Solar LED Street Light provides bright, energy-efficient outdoor illumination using solar power.",
+ applications: [
+  "Roads & Highways",
+  "Streets & Residential Areas",
+  "Parking Lots",
+  "Gardens & Parks",
+  "Industrial Areas",
+  "Rural & Remote Locations",
+  "Public Spaces",
+],
+},
+"lighting/led-bay-light": {
+  number: "11",
+  name: "Led Bay Light",
+  category: "Lighting",
+  label: "High Brightness | Energy Efficient | Long Life | Low Maintenance | Wide Beam Angle | Industrial Lighting",
+  image: "/images/products/lighting/bay.png",
+  description:"High-performance LED Bay Light delivering powerful, energy-efficient illumination for large indoor spaces.",
+ applications: [
+  "Warehouses & Storage Facilities",
+  "Factories & Industrial Units",
+  "Manufacturing Plants",
+  "Shopping Malls",
+  "Commercial Buildings",
+  "Workshops & Garages",
+  "Sports Facilities",
+],
+},
+
 };
 
 /* =====================================================
@@ -895,4 +983,3 @@ export default async function ProductDetailPage({
     </main>
   );
 }
-

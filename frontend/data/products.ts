@@ -223,6 +223,14 @@ export const productCategories = [
         "Minimal architectural lighting for modern interior applications.",
       image: "/images/products/lighting/concealed-light.jpg",
     },
+    {
+  slug: "slim",
+  name: "Slim Led Batten",
+  shortName: "slim",
+  description:
+    "Minimal architectural lighting for modern interior applications.",
+  image: "/images/products/lighting/slim.png",
+},
   ],
 },
 ];

@@ -130,6 +130,7 @@ export default function Footer() {
                 width={170}
                 height={60}
                 className="rounded-xl p-2"
+                priority
               />
             </Link>
 

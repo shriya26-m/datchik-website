@@ -218,16 +218,16 @@ const categories = {
       "Modern lighting solutions for residential, commercial, industrial and architectural applications.",
 
     products: [
-      {
+       {
         name: "Panel Light",
         slug: "panel-light",
-        image: "/images/products/lighting/panellight.png",
+        image: "/images/products/lighting/concealedlight.png",
         description:
           "Modern indoor lighting solution.",
       },
 
       {
-        name: "Floodlight",
+        name: "Flood Light",
         slug: "flood-light",
         image: "/images/products/lighting/floodlight.png",
         description:
@@ -245,7 +245,7 @@ const categories = {
       {
         name: "LED Bulb",
         slug: "led-bulb",
-        image: "/images/products/lighting/LEDBULB.png",
+        image: "/images/products/lighting/LedBulb.png",
         description:
           "LED lighting available from 0W to 15W.",
       },
@@ -259,12 +259,46 @@ const categories = {
       },
 
       {
-        name: "Concealed Light",
-        slug: "concealed-light",
-        image: "/images/products/lighting/concealedlight.png",
+        name: "Slim Led Batten",
+        slug: "slim-led-batten",
+        image: "/images/products/lighting/slim.png",
         description:
-          "Minimal architectural lighting solution.",
+          "Energy-efficient Slim LED Batten offering bright, uniform illumination with a sleek design for homes and offices.",
       },
+
+      {
+        name: "Led Strip Light",
+        slug: "led-strip-light",
+        image: "/images/products/lighting/strip.png",
+        description:
+          "Flexible LED Strip Light providing bright, energy-efficient illumination for decorative and accent lighting.",
+      },
+      {
+        name: "Cob LED Spot Light",
+        slug: "Cob-LED-Spot-Light",
+        image: "/images/products/lighting/cobled.png",
+        description:
+          "COB LED Spot Light delivers focused, bright illumination with high efficiency and a modern design.",
+      },
+
+      {
+        name: "Led Bay Light",
+        slug: "led-bay-light",
+        image: "/images/products/lighting/bay.png",
+        description:
+          "High-performance LED Bay Light delivering powerful, energy-efficient illumination for large indoor spaces.",
+      },
+      {
+        name: "Solar Led Street Light",
+        slug: "solar-led-street-light",
+        image: "/images/products/lighting/solarlight.png",
+        description:
+          "Solar LED Street Light provides bright, energy-efficient outdoor illumination using solar power.",
+      },
+
+
+      
+      
     ],
   },
 };

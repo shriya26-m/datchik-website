@@ -62,7 +62,7 @@ export default function AboutHero() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative min-h-[720px] overflow-hidden bg-slate-950 text-white">
+    <section className="relative h-[660px] overflow-hidden bg-slate-10 text-white">
       {/* ================================================= */}
       {/* BACKGROUND IMAGE */}
       {/* ================================================= */}

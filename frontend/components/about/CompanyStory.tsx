@@ -8,7 +8,7 @@ export default function CompanyStory() {
   return (
     <section className="relative overflow-hidden bg-white py-28 lg:py-36">
       {/* Decorative background */}
-      <div className="absolute right-0 top-20 h-72 w-72 rounded-full bg-blue-50 blur-[100px]" />
+      <div className="absolute right-0 top-20 h- w-72 rounded-full bg-blue-50 blur-[100px]" />
 
       <div className="relative mx-auto max-w-7xl px-6">
         {/* Section heading */}
@@ -20,7 +20,7 @@ export default function CompanyStory() {
           className="mb-20"
         >
           <div className="flex items-center gap-4">
-            <span className="h-px w-12 bg-blue-600" />
+            <span className="h-px w-12 bg-blue-600"/>
 
             <span className="text-sm font-semibold uppercase tracking-[4px] text-blue-600">
               Our Story
@@ -50,7 +50,7 @@ export default function CompanyStory() {
                 src="/images/about/image.png"
                 alt="Datchik Electronics"
                 width={1536}
-                height={2524}
+                height={1024}
                 priority
                 className=" h-[500px] w-full object-contain transition duration-700 hover:scale-[1.02]"
               />

@@ -9,7 +9,7 @@ const categories = [
     label: "Healthcare Electronics",
     description:
       "Practical electronic products for health, wellness and measurement applications.",
-    image: "/images/products/biomedical/heat-belt.png",
+    image: "/images/products/biomedical/heat-belt.jpeg",
   },
 
   {
@@ -40,7 +40,7 @@ const categories = [
     label: "Lighting Electronics",
     description:
       "Modern lighting products including panel lights, floodlights, streetlights and decorative solutions.",
-    image: "/images/products/lighting/panellight.png",
+    image: "/images/products/lighting/Panellight.png",
   },
 ];
 
