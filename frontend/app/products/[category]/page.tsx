@@ -340,12 +340,12 @@ export default async function CategoryPage({
           HERO
       ================================================== */}
 
-      <section className="bg-[#061426] px-6 pb-20 pt-36 text-white lg:px-12">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-[#061426] px-6 pb-2 pt-2 text-white lg:px-12">
+        <div className="mx-auto  max-w-7xl">
 
           <Link
             href="/products"
-            className="text-sm text-slate-400 transition hover:text-cyan-400"
+            className="text-3xl text-slate-200 transition hover:text-cyan-400"
           >
             ← All Products
           </Link>
