@@ -453,6 +453,14 @@ export default function Navbar() {
           >
             Event &amp; Media
           </Link>
+
+          <Link
+            href="/stem"
+            onClick={closeAllMenus}
+            className="rounded-lg px-4 py-2 text-[15px] font-medium text-slate-700 transition hover:bg-sky-500 hover:text-white"
+          >
+            STEM Eduction Program
+          </Link>
         </nav>
 
         {/* GET QUOTE */}
@@ -725,6 +733,14 @@ export default function Navbar() {
               className="border-b border-slate-100 py-4 font-medium text-slate-700"
             >
               Event &amp; Media
+            </Link>
+
+            <Link
+              href="/stem"
+              onClick={closeMenu}
+              className="border-b border-slate-100 py-4 font-medium text-slate-700"
+            >
+              STEM Education Program
             </Link>
 
             {/* GET QUOTE */}

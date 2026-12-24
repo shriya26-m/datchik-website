@@ -6,6 +6,8 @@ import Services from "@/components/home/Services";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Industries from "@/components/home/Industries";
 import ContactCTA from "@/components/ContactCTA";
+
+
 // import Footer from "@/components/layout/Footer";
 
 export default function Home() {
@@ -18,6 +20,8 @@ export default function Home() {
       <Services />
       <WhyChooseUs />
       <Industries />
+      
+       
       {/* <ContactCTA /> */}
       {/* <Footer /> */}
     </>

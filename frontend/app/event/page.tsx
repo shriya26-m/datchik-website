@@ -9,7 +9,7 @@ const events = [
     image: "/images/event/im2.jpeg",
     description:
       "Showcasing our latest electronic products and innovative solutions.",
-    link: "/event/technology-exhibition",
+    
   },
   {
     id: 2,
@@ -17,14 +17,14 @@ const events = [
     image: "/images/event/im4.jpeg",
     description:
       "Connecting with industry professionals and business partners.",
-    link: "/event/b2b-buyer-seller-meet",
+    
   },
   {
     id: 3,
     title: "Company Activities",
     image: "/images/event/im9.jpeg",
     description: "Highlights from our company activities and achievements.",
-    link: "/event/company-activities",
+    
   },
 ];
 
@@ -149,13 +149,6 @@ export default function EventsPage() {
                   <p className="mt-3 leading-7 text-slate-600">
                     {event.description}
                   </p>
-
-                  <Link
-                    href={event.link}
-                    className="mt-5 inline-flex items-center gap-2 font-semibold text-sky-600 transition hover:gap-3"
-                  >
-                    View Details <span>→</span>
-                  </Link>
                 </div>
               </article>
             ))}
