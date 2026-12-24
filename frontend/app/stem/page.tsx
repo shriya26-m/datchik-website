@@ -41,14 +41,13 @@ export default function StemPage() {
           {/* LEFT CONTENT */}
           <div className="w-full min-w-0">
 
-            <p className="mb-5 text-left text-lg font-bold tracking-[3px] text-orange-400 sm:text-xl sm:tracking-[4px]">
-              Empowering Young Minds Through Science,
-            </p>
+<p className="m-0 text-left text-lg font-bold leading-tight tracking-[2px] text-orange-400 sm:text-xl sm:tracking-[3px]">
+  Empowering Young Minds Through Science,
+</p>
 
-            <p className="mb-5 text-left text-lg font-bold tracking-[3px] text-orange-400 sm:text-xl sm:tracking-[4px]">
-              Technology, Engineering & Mathematics
-            </p>
-
+<p className="m-0 text-left text-lg font-bold leading-tight tracking-[2px] text-orange-400 sm:text-xl sm:tracking-[3px]">
+  Technology, Engineering & Mathematics
+</p>
             <p className="mt-7 mb-1 max-w-xl text-justify text-base font-bold leading-8 text-gray-300 md:text-lg">
               At Datchik Electronics Private Limited, we believe that the future
               belongs to young innovators, creators, and problem-solvers.

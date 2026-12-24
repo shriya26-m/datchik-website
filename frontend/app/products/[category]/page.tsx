@@ -425,7 +425,7 @@ export default async function CategoryPage({
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-6 text-slate-500">
+                  <p className="mt-3  text-justify text-sm leading-6 text-slate-500">
                     {product.description}
                   </p>
                 </div>
