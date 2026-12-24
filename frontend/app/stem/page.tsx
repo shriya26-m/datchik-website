@@ -28,23 +28,24 @@ const processSteps = [
 
 export default function StemPage() {
   return (
-    <main className="bg-white text-[#0b1d32]">
+    <main className="w-full overflow-hidden bg-white text-[#0b1d32]">
 
       {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-[#0b1d32]">
+      <section className="relative w-full overflow-hidden bg-[#0b1d32]">
 
-        <div className="absolute -top-40 -right-32 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
+        {/* Background Effect */}
+        <div className="pointer-events-none absolute -right-32 -top-40 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
 
-        <div className="relative mx-auto grid max-w-[1900px] items-center gap-8 px-5 py-12 md:grid-cols-[0.9fr_1.1fr] md:gap-10 md:px-5 md:py-14">
+        <div className="relative mx-auto grid w-full max-w-[1800px] grid-cols-1 items-center gap-10 px-5 py-12 sm:px-8 md:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] md:gap-10 md:px-8 md:py-14 lg:gap-12 lg:px-10">
 
           {/* LEFT CONTENT */}
-          <div className="w-full">
+          <div className="w-full min-w-0">
 
-            <p className="mb-5 mt-2 text-justify text-xl font-bold tracking-[4px] text-orange-400">
+            <p className="mb-5 text-left text-lg font-bold tracking-[3px] text-orange-400 sm:text-xl sm:tracking-[4px]">
               Empowering Young Minds Through Science,
             </p>
 
-            <p className="mb-5 mt-2 text-justify text-xl font-bold tracking-[4px] text-orange-400">
+            <p className="mb-5 text-left text-lg font-bold tracking-[3px] text-orange-400 sm:text-xl sm:tracking-[4px]">
               Technology, Engineering & Mathematics
             </p>
 
@@ -79,9 +80,9 @@ export default function StemPage() {
           </div>
 
           {/* RIGHT IMAGE */}
-          <div className="relative w-full md:scale-[1.03]">
+          <div className="w-full min-w-0">
 
-            <div className="relative w-full overflow-hidden rounded-2xl border border-orange-500/30 shadow-[0_0_50px_rgba(249,115,22,0.25)]">
+            <div className="relative w-full overflow-hidden rounded-2xl border border-orange-500/30 shadow-[0_0_45px_rgba(249,115,22,0.25)]">
 
               <Image
                 src="/images/stem/s12.jpeg"
@@ -89,7 +90,7 @@ export default function StemPage() {
                 width={1600}
                 height={900}
                 priority
-                sizes="(max-width: 768px) 100vw, 60vw"
+                sizes="(max-width: 767px) 100vw, (max-width: 1200px) 50vw, 55vw"
                 className="block h-auto w-full object-contain"
               />
 
