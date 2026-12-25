@@ -57,18 +57,14 @@ export default function About() {
                   "/images/about/dc-ortho-kit.jpeg",
                   "/images/about/acortho-1led.jpeg",
 
-                  
-
                   // Duplicate for infinite loop
-  
-
                   // "/images/about/expo.jpg",
                   // "/images/about/team1.jpg",
                   "/images/about/lel-display.jpeg",
                   "/images/about/heat-belt.png",
                   "/images/about/heatbelt.jpeg",
                   "/images/about/dc-ortho-kit.jpeg",
-                  "/images/about/acortho-1led.jpeg",
+                  "/images/about/acortho-1led.jpeg"
 
                   // "/images/about/expo.jpg",
                   // "/images/about/team1.jpg",

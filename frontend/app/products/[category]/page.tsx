@@ -215,7 +215,7 @@ const categories = {
       {
         name: "Panel Light",
         slug: "panel-light",
-        image: "/images/products/lighting/concealedlight.png",
+        image: "/images/products/lighting/panellight.png",
         description:
           "Brighten interior spaces with our Panel Light, designed to provide an even lighting appearance for suitable offices, homes, and commercial environments.",
       },
@@ -290,6 +290,13 @@ const categories = {
           "Improve road and outdoor visibility with our Street Light, designed to illuminate suitable streets, pathways, and public or private outdoor areas.",
       },
       // Product list
+      {
+        name: "Concealed-light",
+        slug: "concealed-light",
+        image: "/images/products/lighting/light.png",
+        description:
+          "Brighten interior spaces with our Panel Light, designed to provide an even lighting appearance for suitable offices, homes, and commercial environments.",
+      },
       
     ],
   },

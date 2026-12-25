@@ -498,7 +498,7 @@ const products = {
     label: "Architectural Lighting",
 
     // FIXED
-    image: "/images/products/lighting/concealedlight.png",
+    image: "/images/products/lighting/light.png",
 
     description:
       "The Concealed Light is designed for lighting installations where the light source or fixture is intended to remain discreet within the surrounding interior. It can be considered for suitable residential, commercial, and architectural spaces where a neat ceiling or surface appearance is preferred. The product supports general interior lighting design while keeping the fixture visually integrated with its surroundings. Installation should follow the product's specified dimensions, electrical requirements, mounting method, and lighting characteristics for optimal suitability.",
@@ -604,10 +604,10 @@ const products = {
       "Workshops & Garages",
       "Sports Facilities",
     ],
+
+    // Product detail
     
-   // Product detail
-  
-  }
+  },
 };
 
 /* =====================================================
@@ -786,8 +786,8 @@ export default async function ProductDetailPage({
               </h2>
             </div>
 
-            <div>
-              <p className="max-w-3xl text-xl leading-9 text-slate-600">
+            <div className="w-full min-w-0 max-w-full">
+              <p className="w-full min-w-0 max-w-full break-words text-xl leading-9 text-slate-600">
                 {product.description}
               </p>
 

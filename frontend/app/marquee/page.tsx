@@ -1,12 +1,10 @@
 
 import Marquee from "@/components/Marquee";
 
-export default function MarqueePage() {
+export default function StemPage() {
   return (
-    <main>
-
+    <main className="min-h-screen w-full overflow-hidden">
       <Marquee />
-
     </main>
   );
 }

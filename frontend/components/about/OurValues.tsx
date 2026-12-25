@@ -181,13 +181,13 @@ export default function OurValues() {
                 className="h-full"
               >
                 {/* Image */}
-                <div className="relative h-64 w-full overflow-hidden bg-slate-200 md:h-72">
+                <div className="relative h-64 w-full overflow-hidden bg-slate-200 md:h-110">
                   <Image
                     src={selectedValue.image}
                     alt={selectedValue.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 55vw"
-                    className="object-cover"
+                    className=" object-cover"
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
